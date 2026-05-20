@@ -1,0 +1,310 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background: #f5f5f5;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.navbar{
+    width: 100%;
+    height: 50px;
+    background: #fff;
+    border-radius: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+.navbar .logo{
+    font-size: 20px;
+    font-weight: 600;
+    color: #333;
+    margin-left: 20px;
+}
+.navbar .nav-links{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+.navbar .nav-links li a{
+    text-decoration: none;
+    color: #333;
+    
+}
+.hero-section{
+    width: 100%;
+    height: 350px;
+    background: #9dbbdd;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    margin-top: 20px;
+    flex-direction: column;
+}
+.cta-button{
+    padding: 10px 20px;
+    background: #333;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+.features-row {
+    display: flex; 
+    gap: 20px; /* Creates consistent gaps between your cards */
+    max-width: 1200px; /* Limits how wide the row gets on big desktops */
+    margin: 40px auto; /* Centers the whole row on the screen */
+    padding: 0 20px;
+}
+
+/* EACH INDIVIDUAL CARD */
+.content {
+    flex: 1; /* Forces all 3 feature sections to be the exact same width */
+    background: #fff;
+    border-radius: 12px; /* Kept your nice rounded corners idea! */
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.05);
+    border: 1px solid #eee;
+}
+
+.content h2 {
+    margin: 10px 0;
+    font-size: 20px;
+}
+
+/* 4. FOOTER: Full width at the bottom */
+.footer {
+    width: 100%; /* Changed from 400px */
+    background: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    margin-top: 40px;
+    border-top: 1px solid #eee;
+}
+
+.footer a {
+    color: #333;
+    text-decoration: none;
+}
+/* gallery.html */
+.gallery-header {
+    text-align: center;
+    padding: 40px 20px 10px 20px;
+}
+
+.gallery-header p {
+    font-size: 14px;
+    color: #666;
+    text-transform: uppercase;
+}
+
+.gallery-header h1 {
+    font-size: 32px;
+    color: #222;
+    margin-top: 5px;
+}
+
+/* Base Gallery Grid Box with 16px Gaps */
+.gallery-grid {
+    display: grid;
+    gap: 16px; 
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* SCREEN CONTROL RULES (Media Queries) */
+
+/* Desktop view: 3 columns */
+@media (min-width: 1025px) {
+    .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Tablet view: 2 columns */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile view: 1 column */
+@media (max-width: 767px) {
+    .gallery-grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+/* Gallery Card Box */
+.gallery-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+/* Target sizing for images */
+.gallery-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover; /* Keeps picture proportions from stretching */
+    display: block;
+}
+
+/* Caption spacing */
+.image-caption {
+    text-align: center;
+    padding: 15px;
+    font-weight: 600;
+    font-size: 15px;
+    color: #444;
+}
+
+/* sticky-nav.html */
+.sticky-navbar {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    background: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    z-index: 1000; /* Ensures it stays above other content */
+}
+.navbar.sticky {
+    position: sticky;
+    top: 0;
+    z-index: 999; /* Ensures it stays layered on top of the scrolling text */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle bottom shadow */
+}
+
+/* Styles for each text content section */
+.content-section {
+    padding: 80px 40px;
+    height: 500px; /* Gives plenty of height to allow long scrolling */
+    border-bottom: 1px solid #ddd;
+    scroll-margin-top: 60px; /* Prevents the sticky nav from covering headings when you jump sections */
+}
+
+/* Alternating section background colors so you can see the pages change cleanly */
+#section1, #section3, #section5 {
+    background-color: #ffffff;
+}
+
+#section2, #section4 {
+    background-color: #eaeaea;
+}
+
+.content-section h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.content-section p {
+    font-size: 16px;
+    color: #555;
+}
+/* faq.html */
+
+.faq-container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.faq-container h1 {
+    text-align: center;
+    color: #222;
+    margin-bottom: 5px;
+}
+
+.faq-subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 15px;
+}
+
+/* Individual FAQ wrapper layout */
+.faq-item {
+    background-color: #ffffff;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+/* Style the summary header box */
+.faq-trigger {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 20px;
+    background-color: #fcfcfc;
+    font-weight: 600;
+    color: #333;
+    cursor: pointer;
+    list-style: none; /* Removes default triangle in Chrome/Firefox */
+}
+
+/* Hide default triangle indicator specifically for Safari */
+.faq-trigger::-webkit-details-marker {
+    display: none;
+}
+
+/* Adds custom '+' indicator to the right side */
+.faq-trigger::after {
+    content: '+';
+    font-size: 18px;
+    font-weight: bold;
+    color: #e65100;
+}
+
+/* Changes the symbol to '−' dynamically when the details box is open */
+.faq-item[open] .faq-trigger::after {
+    content: '−';
+}
+
+/* Styles the text inside the expanding dropdown block */
+.faq-content {
+    padding: 0px 20px 20px 20px;
+    border-left: 4px solid #2e7d32; /* Beautiful left border accent */
+    color: #555;
+    font-size: 15px;
+    
+    /* Smooth padding animation trick */
+    animation: slideDown 0.3s ease-out;
+}
+
+/* Animation keyframe to make content appear smoothly */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
